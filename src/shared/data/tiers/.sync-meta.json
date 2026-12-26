@@ -1,12 +1,12 @@
 {
   "repo": "repoe-fork/repoe-fork.github.io",
   "etags": {
-    "poe1/mods_by_base.json": "\"6a7d6711-1442a4b\"",
-    "poe1/mods.json": "\"6a7d6712-20b0b8a\"",
-    "poe1/base_items.json": "\"6a7d6711-7a74ff\"",
-    "poe2/mods_by_base.json": "\"6a7d3719-54ee75\"",
-    "poe2/mods.json": "\"6a7d371a-c4ecf1\"",
-    "poe2/base_items.json": "\"6a7d3718-7c9ebe\""
+    "poe1/mods_by_base.json": "\"6b2bc7c9-147f4c5\"",
+    "poe1/mods.json": "\"6b2bc7fc-217d852\"",
+    "poe1/base_items.json": "\"6b2bc7fc-7eef7c\"",
+    "poe2/mods_by_base.json": "\"6b2d1352-66bb51\"",
+    "poe2/mods.json": "\"6b2d1331-e3b2b9\"",
+    "poe2/base_items.json": "\"6b2d1355-880739\""
   },
-  "timestamp": "2026-08-14T07:53:10.908Z"
+  "timestamp": "2026-12-26T12:56:54.705Z"
 }
